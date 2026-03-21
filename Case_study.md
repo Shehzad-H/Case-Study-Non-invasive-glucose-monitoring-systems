@@ -7,3 +7,5 @@ Biomedical Engineering Undergraduate, University of Missouri, USA
 
 </div>
 
+## **ABSTRACT**
+
